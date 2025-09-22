@@ -36,3 +36,28 @@
     transform: rotate(360deg);
   }
 }
+
+@media print {
+  body {
+    -webkit-print-color-adjust: exact; /* giữ màu */
+  }
+
+  /* Ẩn nút export khi in */
+  button {
+    display: none;
+  }
+
+  /* Ngăn cắt trang */
+  * {
+    page-break-inside: avoid !important;
+    page-break-before: avoid !important;
+    page-break-after: avoid !important;
+  }
+
+  /* Ép toàn bộ nội dung thành 1 trang (scale nhỏ lại nếu cần) */
+  .print-page {
+    transform: scale(0.8); /* chỉnh % để fit vừa trang */
+    transform-origin: top left;
+    width: 100%;
+  }
+}
