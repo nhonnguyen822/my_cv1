@@ -34,7 +34,7 @@ const ProjectComponent = () => {
             role: "Developer Team",
             duration: "2 Weeks",
             img: imgDuAnMarketing,
-            github: "https://github.com/yourname/warehouse",
+            github: "https://github.com/1Ir-is/Hospital-Management",
             description: "Hospital Management System is a web application designed to support hospital staff in managing patient care, appointments, lab tests, billing, and internal hospital operations efficiently.",
             tasks: [
                 "Patient check-in and get queue number",
